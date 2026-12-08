@@ -49,5 +49,5 @@ User and assistant prose, plus tool names. Tool results, thinking blocks, and si
 
 ```sh
 uv sync
-uv run black --check . && uv run ruff check . && uv run mypy session_migrate.py tests && uv run pytest
+uv run black --check . && uv run ruff check . && uv run ty check session_migrate.py tests && uv run pytest
 ```

@@ -1,4 +1,9 @@
-# session-migrate
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="session-migrate" width="440">
+  </picture>
+</h1>
 
 Move a paused Claude Code session onto Codex, then move the new work back into the same Claude session.
 

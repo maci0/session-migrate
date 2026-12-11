@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 112" width="590" height="112" role="img" aria-label="session-migrate">
+  <title>session-migrate</title>
+  <g transform="translate(4 4) scale(0.40625)">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b212e"/>
+      <stop offset="100%" stop-color="#0e121a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#tile)"/>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#glow)"/>
+  <rect x="15.5" y="15.5" width="225" height="225" rx="52.5" fill="none" stroke="url(#rim)" stroke-width="2.5"/>
+  <!-- Left session card (warm amber) -->
+  <rect x="46" y="64" width="66" height="92" rx="14" fill="#2c2218" stroke="#f59e0b" stroke-width="6"/>
+  <line x1="60" y1="88" x2="96" y2="88" stroke="#fde68a" stroke-width="6" stroke-linecap="round"/>
+  <line x1="60" y1="108" x2="88" y2="108" stroke="#f59e0b" stroke-width="6" stroke-linecap="round"/>
+  <!-- Right session card (emerald) -->
+  <rect x="144" y="100" width="66" height="92" rx="14" fill="#132922" stroke="#10b981" stroke-width="6"/>
+  <line x1="158" y1="124" x2="194" y2="124" stroke="#a7f3d0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="158" y1="144" x2="186" y2="144" stroke="#10b981" stroke-width="6" stroke-linecap="round"/>
+  <!-- Bidirectional arrows -->
+  <path d="M120 76 H172 L160 62 M172 76 L160 90" fill="none" stroke="#fbbf24" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136 180 H84 L96 166 M84 180 L96 194" fill="none" stroke="#34d399" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  </g>
+  <text x="128" y="75" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, monospace" font-size="44" font-weight="700" letter-spacing="-1"><tspan fill="#d97706">session-</tspan><tspan fill="#059669">migrate</tspan></text>
+</svg>

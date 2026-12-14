@@ -1020,7 +1020,11 @@ SCHEMA: Json = {
                     "type": "boolean",
                     "description": "Only sessions with a live process.",
                 },
-                {"name": "--limit", "type": "integer", "description": "Maximum sessions to return."},
+                {
+                    "name": "--limit",
+                    "type": "integer",
+                    "description": "Maximum sessions to return.",
+                },
                 {
                     "name": "--offset",
                     "type": "integer",
